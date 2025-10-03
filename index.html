@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1-lesson</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+</head>
+<body class="max-w-[90%] mx-auto">
+    <div class="py-5 px-5">
+    </div>
+    <div class="flex items-center gap-5 py-5 border-y border-primary rounded-xl px-5">
+        <input type="text" placeholder="num1" class="input input-primary">
+        <select name="" id="" class="select select-primary max-w-[70px]">
+            <option value="+">+</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+            <option value="-">-</option>
+        </select>
+        <input type="text" placeholder="num2" class="input input-primary">
+        <button class="btn btn-primary">=</button>
+        <p id="result" class="btn">0</p>
+    </div>
+   
+    <button class="btn btn-primary mt-10">Darkmode</button>
+    <button class="btn btn-secondary mt-10 ml-10">Lightmode</button>
+    <script src="./main.js"></script>
+</body>
+</html>
